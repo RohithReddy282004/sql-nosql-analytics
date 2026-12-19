@@ -16,3 +16,10 @@ Hands-on querying and database design on Microsoft's **AdventureWorks** sales da
 
 ## Skills demonstrated
 SQL (T-SQL) · Joins & subqueries · Aggregation · MongoDB · ER modeling · Normalization (1NF→3NF) · Relational schema design
+
+## 🖥️ Slides (PPTX)
+In-class database design exercises, completed:
+- [Conceptual database design (e-commerce scenario)](slides/01_conceptual_database_design.pptx)
+- [Functional dependency](slides/02_functional_dependency.pptx)
+- [Transforming ER diagrams to relations](slides/03_er_to_relations.pptx)
+- [Mapping supertype / subtype relations](slides/04_mapping_supertype_subtype.pptx)
